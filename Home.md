@@ -1,0 +1,1 @@
+Welcome to the Abschlussprojekt_2025_PLA-2_neujan_Board_SelfhostedCloud wiki!
